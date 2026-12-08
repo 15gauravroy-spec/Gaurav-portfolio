@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Gaurav Kumar Roy, Senior Graphic Designer</title>
+<meta name="description" content="Write to Gaurav Kumar Roy about e-commerce creatives, A+ content, campaigns, packaging, AI imagery and video.">
+<meta name="theme-color" content="#6f0e08">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" data-hdr>
+  <a class="hdr__logo" href="index.html" aria-label="Gaurav, home"><img src="assets/img/portrait.jpg" alt="" width="34" height="34"><span>Gaurav</span></a>
+  <nav class="hdr__nav" aria-label="Main">
+    <a href="work.html">Work</a>
+    <a href="about.html">About</a>
+    <a href="index.html#services">Services</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+<div class="menu" id="menu" hidden>
+  <div class="menu__top"><span class="mono">Gaurav Kumar Roy</span><button class="menu__close" type="button">Close</button></div>
+  <nav aria-label="Mobile"><a href="index.html">Home</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <div class="menu__foot"><a data-mail data-site="email" href="#">email</a><span data-site="location"></span></div>
+</div>
+
+<main id="main">
+  <section class="contact">
+    <div class="contact__info">
+      <p class="eyebrow">Contact</p>
+      <h1 class="h1" data-split>Let’s make it <em>sell</em>.</h1>
+      <p class="lead" data-reveal>Tell me about the product, where it sells and what you need. I’ll reply by email.</p>
+      <dl class="contact__rows" data-reveal>
+        <div><dt>Email</dt><dd><a class="link" data-mail data-site="email" href="mailto:15gauravroy@gmail.com">15gauravroy@gmail.com</a></dd></div>
+        <div><dt>Based in</dt><dd data-site="location">Delhi, India</dd></div>
+        <div><dt>Status</dt><dd><span class="avail" style="font-family:var(--f);text-transform:none;letter-spacing:0;font-size:16px"><i></i><span data-site="availability">Open to freelance and full-time roles</span></span></dd></div>
+        <div><dt>Résumé</dt><dd><a class="link" href="assets/files/Gaurav-Kumar-Roy-CV.pdf" download>Download CV (PDF)</a></dd></div>
+      </dl>
+    </div>
+
+    <form class="form" id="contact-form" novalidate data-reveal>
+      <h2>Start a project</h2>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <div class="opts">
+          <label><input type="checkbox" name="needs" value="Amazon / A+ content"><span>Amazon &amp; A+ content</span></label>
+          <label><input type="checkbox" name="needs" value="Campaign / ads"><span>Campaign &amp; ads</span></label>
+          <label><input type="checkbox" name="needs" value="AI images / film"><span>AI images &amp; film</span></label>
+          <label><input type="checkbox" name="needs" value="Packaging / labels"><span>Packaging &amp; labels</span></label>
+          <label><input type="checkbox" name="needs" value="Social media"><span>Social media</span></label>
+          <label><input type="checkbox" name="needs" value="Motion / video"><span>Motion &amp; video</span></label>
+          <label><input type="checkbox" name="needs" value="Full-time role"><span>A full-time role</span></label>
+        </div>
+      </fieldset>
+      <div class="form__row">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="f-company">Brand or company</label><input id="f-company" name="company" autocomplete="organization"></div>
+        <div class="field"><label for="f-time">Timeline</label>
+          <select id="f-time" name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In 1–3 months</option><option>Just exploring</option></select>
+        </div>
+      </div>
+      <div class="field"><label for="f-msg">About the project</label><textarea id="f-msg" name="message" required placeholder="The product, where it sells, and what you’d like made."></textarea></div>
+      <div class="form__foot">
+        <p class="form__note">Your message comes straight to my inbox, and I’ll reply by email.</p>
+        <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn--red" type="submit"><span class="btn__txt">Send message</span> <span class="btn__ico"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+      </div>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="ftr" style="margin-top:12px">
+  <svg class="ftr__word" viewBox="0 0 1000 292" aria-hidden="true"><text x="0" y="292" font-size="356" textLength="1000" lengthAdjust="spacingAndGlyphs">GAURAV</text></svg>
+  <div class="ftr__bot"><p>© <span data-year>2026</span> Gaurav Kumar Roy · Graphic, e-commerce &amp; AI design</p><a href="index.html">Home</a></div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/media.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
